@@ -1,0 +1,89 @@
+/* =========================================================
+   styles.css  —  JavaFX stylesheet for FinRisk Pro
+   Applied to: scrollbars, pie chart, form controls
+   ========================================================= */
+
+/* ── Scroll pane background ─────────────────────────────── */
+.scroll-pane {
+    -fx-background-color: #0a0e1a;
+    -fx-border-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: #0a0e1a;
+}
+
+/* ── Scrollbar track ────────────────────────────────────── */
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: #1f2937;
+    -fx-border-color: transparent;
+}
+
+/* ── Scrollbar thumb ────────────────────────────────────── */
+.scroll-bar:vertical .thumb,
+.scroll-bar:horizontal .thumb {
+    -fx-background-color: #374151;
+    -fx-background-radius: 4;
+}
+
+/* ── Arrow buttons (hide them) ──────────────────────────── */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-background-color: #374151;
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* ── Pie chart ──────────────────────────────────────────── */
+.chart {
+    -fx-background-color: transparent;
+}
+.chart-content {
+    -fx-background-color: transparent;
+}
+.chart-legend {
+    -fx-background-color: transparent;
+}
+.chart-legend-item {
+    -fx-text-fill: #9ca3af;
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 11px;
+}
+.chart-title {
+    -fx-text-fill: #9ca3af;
+}
+.chart-pie-label {
+    -fx-fill: #d1d5db;
+    -fx-font-size: 10px;
+}
+
+/* ── Pie slice colours ───────────────────────────────────── */
+.default-color0.chart-pie { -fx-pie-color: #3b82f6; }   /* Stocks – blue    */
+.default-color1.chart-pie { -fx-pie-color: #f59e0b; }   /* Crypto – amber   */
+.default-color2.chart-pie { -fx-pie-color: #10b981; }   /* Bonds  – green   */
+.default-color3.chart-pie { -fx-pie-color: #8b5cf6; }   /* Index  – purple  */
+.default-color4.chart-pie { -fx-pie-color: #ef4444; }   /* Other  – red     */
+
+/* ── Text field focus glow ───────────────────────────────── */
+.text-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, #3b82f655, 8, 0, 0, 0);
+}
+
+/* ── Slider ─────────────────────────────────────────────── */
+.slider .track {
+    -fx-background-color: #374151;
+    -fx-background-radius: 4;
+}
+.slider .thumb {
+    -fx-background-color: #3b82f6;
+    -fx-background-radius: 50%;
+    -fx-effect: dropshadow(gaussian, #3b82f666, 6, 0, 0, 0);
+}
